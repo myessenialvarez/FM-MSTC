@@ -52,4 +52,4 @@ Input format: `y` is an *n × p* matrix; `cc` is an *n × p* indicator matrix (1
 
 ## Authors
 
-Maria Yessenia Alvarez Gil, Aldo William Medina Garay and Víctor Hugo Lachos Dávila.
+Maria Yessenia Alvarez Gil and Víctor Hugo Lachos Dávila.
