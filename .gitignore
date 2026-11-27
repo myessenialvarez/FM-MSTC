@@ -1,0 +1,8 @@
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+*.o
+*.so
+*.dll
+.DS_Store
